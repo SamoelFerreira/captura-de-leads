@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Leads</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>📋 Cadastro de Leads</h1>
+                <p>Preencha os dados abaixo para entrar em contato</p>
+            </div>
+            
+            <form id="leadForm" class="lead-form">
+                <div class="input-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+                </div>
+                
+                <div class="phone-group">
+                    <div class="input-group ddd-group">
+                        <label for="ddd">DDD</label>
+                        <input type="text" id="ddd" name="ddd" required placeholder="11" maxlength="2">
+                    </div>
+                    <div class="input-group telefone-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="text" id="telefone" name="telefone" required placeholder="99999-9999" maxlength="10">
+                    </div>
+                </div>
+                
+                <button type="submit" id="submitBtn" class="submit-btn">
+                    <span class="btn-text">Cadastrar Lead</span>
+                    <span class="btn-loading" style="display: none;">Enviando...</span>
+                </button>
+            </form>
+            
+            <div id="message" class="message" style="display: none;"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
